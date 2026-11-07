@@ -444,8 +444,6 @@
     #define I2S_DOUT_PIN      16      // Serial Audio Data Output line (Playback)
     #define I2S_DIN_PIN       17      // Serial Audio Data Input line (Microphone)
 
-#endif // _USER_CONFIG_OVERRIDE_H_
-
 #endif
 
 #endif  // _USER_CONFIG_OVERRIDE_H_
