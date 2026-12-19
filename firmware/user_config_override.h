@@ -227,7 +227,7 @@
     #ifndef USE_TASMOTA_CLIENT_FLASH_SPEED
         #define USE_TASMOTA_CLIENT_FLASH_SPEED 57600    // Configure the baud rate of the bootloader
     #endif
-    #ifndef USE_TASMOTA_CLIENT_SERIAL_SPEED 57600  
+    #ifndef USE_TASMOTA_CLIENT_SERIAL_SPEED  
         #define USE_TASMOTA_CLIENT_SERIAL_SPEED 57600    // Configure the baud rate at which the client microcontroller will be interfacing to Tasmota
     #endif
 #endif
